@@ -15,3 +15,7 @@ jobs:
           node-version: '22'
       - run: npm run check
       - run: npm run check:discovery
+      - run: npm ci
+        working-directory: mcp
+      - run: node checks.mjs
+        working-directory: mcp

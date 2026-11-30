@@ -1,0 +1,6 @@
+expected_id,expected_date,amount,currency,counterparty,reference
+E-01,2026-11-02,1250.00,USD,Northwind Trading,INV-4471
+E-02,2026-11-03,980.50,USD,Contoso Ltd,INV-4480
+E-03,2026-11-06,980.50,USD,Fabrikam Inc,INV-4482
+E-04,2026-11-05,4300.00,EUR,Tailspin Toys GmbH,88-2
+E-05,2026-11-20,1250.00,USD,Northwind Trading,INV-4490

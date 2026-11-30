@@ -22,6 +22,10 @@ Open [http://127.0.0.1:8000](http://127.0.0.1:8000). The preparation command dow
 
 The app uses browser modules and a worker. Serve it over HTTP locally or HTTPS when hosted; opening `index.html` as a file is insufficient. Cloudflare Pages reads `_headers`; Python's development server does not apply those headers.
 
+## Use it from Claude (MCP)
+
+The [`mcp/`](mcp/) folder runs the same matching rules as an MCP server, so Claude Desktop or Claude Code can work through the review queue and record proposals for a person to approve. See [`mcp/README.md`](mcp/README.md).
+
 ## Inputs and review
 
 Import two UTF-8 CSVs. The interface supports column mapping and provides empty templates.
